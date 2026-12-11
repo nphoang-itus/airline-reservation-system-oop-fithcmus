@@ -1,5 +1,17 @@
 # AIRLINES RESERVATION SYSTEM
 
+## Tech Stack
+
+<p align="center">
+  <img alt="C++23" src="https://img.shields.io/badge/C%2B%2B23-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white">
+  <img alt="wxWidgets" src="https://img.shields.io/badge/wxWidgets-304A82?style=for-the-badge">
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white">
+  <br>
+  <img alt="CMake" src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&amp;logo=cmake&amp;logoColor=white">
+  <img alt="Docker Compose" src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white">
+  <img alt="GoogleTest" src="https://img.shields.io/badge/GoogleTest-4285F4?style=for-the-badge&amp;logo=google&amp;logoColor=white">
+</p>
+
 ## Mục lục
 1. [Thành viên nhóm và phân công công việc](#i-thành-viên-nhóm-và-phân-công-công-việc)
 2. [Cách thức đánh giá](#ii-cách-thức-đánh-giá)
